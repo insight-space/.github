@@ -9,7 +9,8 @@
 | 仓库 | 说明 |
 |---|---|
 | [insight-studio](https://github.com/mindspace-insight/insight-studio) | 场景编辑器（Wails3 桌面）：三栏编辑、流动组件、日志回放、数据绑定 |
-| [insight-web](https://github.com/mindspace-insight/insight-web) | 大屏驾驶舱（Vue3 + ECharts + three）：3D 数据包脉冲 + 图表同源联动 |
+| [insight-viewer](https://github.com/mindspace-insight/insight-viewer) | 大屏驾驶舱（Wails3 桌面，Vue3 + ECharts + three）：3D 数据包脉冲 + 图表同源联动、日志回放 |
+| [insight-web](https://github.com/mindspace-insight/insight-web) | 平台门户（Vue3）：平台介绍、案例/模型列表、Studio 下载、注册登录 |
 | [insight-mock](https://github.com/mindspace-insight/insight-mock) | 规范驱动的模拟数据生成器（读任意 spec.json 产 JSONL） |
 | [insight-data](https://github.com/mindspace-insight/insight-data) | 共享数据根：数据规范（字段模式/枚举）与场景格式样例 |
 
@@ -20,7 +21,7 @@
 ```bash
 git clone https://github.com/mindspace-insight/insight-mock.git
 cd insight-mock && go run .          # 生成规范模拟数据
-# studio / web 见各仓库 README
+# studio / viewer / web 见各仓库 README
 ```
 
 ## 技术栈
