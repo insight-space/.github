@@ -1,4 +1,4 @@
-# Mindspace · Insight
+# Insight-Space · Insight
 
 **Digital-twin platform: model → scene → data binding → replay → big-screen dashboard.**
 
